@@ -1,0 +1,8 @@
+what I have learnt so far in SQLAlchemy:
+
+✅ Database setup and engine creation
+✅ Model definition with relationships
+✅ Basic CRUD operations
+✅ Session management
+✅ Foreign keys and relationships
+✅ Error handling with IntegrityError
